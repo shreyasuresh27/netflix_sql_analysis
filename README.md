@@ -136,6 +136,4 @@ The following cleaning steps were performed:
 
 ---
 
-B.Tech Computer Science Engineering
 
-Aspiring Data Analyst
