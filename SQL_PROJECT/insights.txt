@@ -1,0 +1,44 @@
+-------INSIGHTS-----
+
+
+Task 1: Content Mix
+
+
+1.Movies make up the majority of Netflix's content catalog, while TV Shows account for a smaller share.
+
+2.Netflix's content strategy appears to be more focused on movies than serialized television content.
+
+
+Task 2: Growth of the Catalog
+
+1.The highest number of titles were added to Netflix in 2019, indicating a period of rapid catalog expansion.
+
+2.Content additions increased significantly during the late 2010s as Netflix expanded its global library.
+
+
+Task 3: Global Presence
+
+1.The United States is the largest contributor to Netflix's content library.
+India and the United Kingdom are among the leading content-producing countries on the platform.
+
+2.Netflix maintains a globally diverse catalog with content sourced from multiple regions.
+
+
+Task 4: Content Ratings
+
+1.TV-MA is the most common content rating on Netflix.
+
+2.The platform contains a substantial amount of content targeted toward mature audiences.
+
+
+Task 5: Genre Analysis
+1"Dramas, International Movies" is the most common genre combination on Netflix
+
+2.Documentaries and Stand-Up Comedy are among the most popular standalone content categories.
+
+
+Task 6: Release Trends
+
+1.Most titles in Netflix's catalog were released in recent years
+2.The newest title in the dataset was released in 2021, while the oldest title dates back to 1925
+

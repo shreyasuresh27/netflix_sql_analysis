@@ -1,0 +1,21 @@
+-----TASK 1-----
+1.NO OF MOVIES,TV SHOWS AND THEIR PERCENTAGE
+
+-----TASK 2-----
+1.HOW MANY TITLES WHERE ADDED EACH YEAR
+2.WHICH YEAR SAW THE MOST ADDITIONS
+
+------TASK 3-----
+1.Which countries contribute the most content? 
+2.What are our top 10 content-producing countries?
+
+------TASK 4-----
+1.Do we have more family-friendly content or mature content?
+
+------TASK 5------
+1.What are the most popular genres
+
+------TASK 6-----
+1.Which release years contain the most content?
+2.Which release year has the most content?
+3.What are the oldest and newest release years?
